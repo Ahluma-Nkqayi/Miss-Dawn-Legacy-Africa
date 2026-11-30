@@ -14,7 +14,7 @@
 
    ============================================================ */
 
-const REGISTRATION_OPEN = false;
+const REGISTRATION_OPEN = true;
 
 /* ============================================================
    DO NOT EDIT BELOW THIS LINE
