@@ -186,7 +186,7 @@
       <div class="formSection">
         <h3>Photo Uploads</h3>
         <p style="font-size:13px;color:var(--muted);margin:-6px 0 18px">
-          Please upload two photos as described below. Read the requirements carefully before submitting.
+          Please upload two photos as described below. Use the example photos as a guide and read the requirements carefully before submitting.
         </p>
 
         <div class="photoGrid">
@@ -195,7 +195,10 @@
           <div class="photoBox" onclick="document.getElementById('halfShot').click()">
             <input type="file" id="halfShot" name="half_shot" accept="image/*" required
               onchange="previewPhoto(this,'halfPreview')">
-            <div class="icon">&#128247;</div>
+            <div class="photoExample">
+              <span class="photoExampleTag">Example</span>
+              <img src="images/example-half-body.jpeg" alt="Example of an acceptable half body shot" loading="lazy">
+            </div>
             <div class="label">Half Body Shot</div>
             <p style="font-size:12px;color:var(--muted);margin:4px 0 0">Click to upload</p>
             <div class="note">
@@ -213,7 +216,10 @@
           <div class="photoBox" onclick="document.getElementById('fullBody').click()">
             <input type="file" id="fullBody" name="full_body" accept="image/*" required
               onchange="previewPhoto(this,'fullPreview')">
-            <div class="icon">&#128100;</div>
+            <div class="photoExample">
+              <span class="photoExampleTag">Example</span>
+              <img src="images/example-full-body.jpeg" alt="Example of an acceptable full body shot" loading="lazy">
+            </div>
             <div class="label">Full Body Shot</div>
             <p style="font-size:12px;color:var(--muted);margin:4px 0 0">Click to upload</p>
             <div class="note">
